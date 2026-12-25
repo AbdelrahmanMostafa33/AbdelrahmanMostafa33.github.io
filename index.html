@@ -9,7 +9,7 @@
 <meta name="color-scheme" content="light">
 <meta name="author" content="Abdelrahman Mostafa">
 <link rel="canonical" href="https://abdelrahmanmostafa33.github.io/">
-<link rel="preload" as="image" href="assets/avatar.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="assets/avatar.jpg" type="image/jpeg" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/inter-latin.woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Abdelrahman Mostafa">
@@ -26,8 +26,7 @@
 <meta name="twitter:image" content="https://abdelrahmanmostafa33.github.io/assets/og-image.jpg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="180x180" href="assets/apple-touch-icon.png">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230071e3'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EAM%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abdelrahman Mostafa","url":"https://abdelrahmanmostafa33.github.io/","image":"https://abdelrahmanmostafa33.github.io/assets/profile.webp","jobTitle":"AI Engineer","address":{"@type":"PostalAddress","addressLocality":"Giza","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Cairo University"},"knowsAbout":["Generative AI","Large language models","Retrieval-augmented generation","LangGraph","LLM evaluation","Machine learning","FastAPI"],"sameAs":["https://github.com/AbdelrahmanMostafa33","https://www.linkedin.com/in/abdelrahman-mostafa33/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Abdelrahman Mostafa","url":"https://abdelrahmanmostafa33.github.io/","image":"https://abdelrahmanmostafa33.github.io/assets/profile.jpg","jobTitle":"AI Engineer","address":{"@type":"PostalAddress","addressLocality":"Giza","addressCountry":"EG"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Cairo University"},"knowsAbout":["Generative AI","Large language models","Retrieval-augmented generation","LangGraph","LLM evaluation","Machine learning","FastAPI"],"sameAs":["https://github.com/AbdelrahmanMostafa33","https://www.linkedin.com/in/abdelrahman-mostafa33/"]}</script>
 <script>
 /* If an image fails to load, remove it (or its whole slide) instead of leaving a broken icon. */
 setTimeout(function(){document.documentElement.classList.add('ready')},2500);
@@ -183,6 +182,21 @@ dialog iframe{width:100%;height:100%;border:0}
 .lt img{width:46px;height:46px;object-fit:contain}
 .pn{font:600 21px/1.2 var(--f);letter-spacing:.011em}
 .pm{font-size:14px;line-height:1.4;color:var(--slate)}
+.project-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:760px;margin:1.4rem auto 0;text-align:left}
+.project-proof>div{min-width:0;padding:14px 16px;border:1px solid rgba(0,0,0,.055);border-radius:16px;background:var(--mist)}
+.project-proof b{display:block;font:600 15px/1.25 var(--f);letter-spacing:0;margin-bottom:.3rem}
+.project-proof span{display:block;color:var(--slate);font-size:12px;line-height:1.35}
+.project-proof+.cta{margin-top:1rem}
+.technical-details{max-width:1080px;margin:2.2rem auto 0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.technical-details summary{display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;padding:1.1rem .2rem;cursor:pointer}
+.technical-details summary::-webkit-details-marker{display:none}
+.technical-details summary strong{display:block;font-size:17px;line-height:1.25}
+.technical-details summary small{display:block;margin-top:.25rem;color:var(--slate);font-size:13px;line-height:1.35}
+.technical-details summary::after{content:'';flex:0 0 auto;display:block;width:32px;height:32px;border-radius:50%;background:linear-gradient(var(--slate),var(--slate)) center/12px 1.5px no-repeat,linear-gradient(var(--slate),var(--slate)) center/1.5px 12px no-repeat,var(--mist)}
+.technical-details[open] summary::after{background:linear-gradient(var(--slate),var(--slate)) center/12px 1.5px no-repeat,var(--mist)}
+.technical-body{padding:0 0 2rem}
+.technical-body .fh{margin-top:1.4rem}
+.technical-body .sp{margin-top:2rem}
 .pjn{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
 .pjn a{padding:.45rem 1rem;border:1px solid var(--hair);border-radius:9999px;font-size:14px;line-height:20px;transition:background .2s}
 .pjn a:hover{background:var(--well)}
@@ -196,6 +210,7 @@ h1,h2{text-wrap:balance}
 @media(max-width:520px){.fl .o{grid-template-columns:1fr}.fl .o .stp+.stp::before{display:none}}
 @media(max-width:860px){nav{grid-template-columns:1fr auto}nav ul{display:none}.sp,.g3,.ab,.row{grid-template-columns:1fr}.pt{max-width:380px;margin:0 auto}.car{--cw:min(290px,78vw)}.ab{text-align:center}.stats{justify-content:center}}
 @media(max-width:520px){.g4,.sp.s4{grid-template-columns:1fr}.nm{font-size:15px}.np{gap:.35rem}.pl{padding:.35rem .7rem}.pl.lg{font-size:15px;padding:.6rem 1.1rem}footer{flex-direction:column;align-items:center;text-align:center}}
+@media(max-width:600px){.project-proof{grid-template-columns:1fr;max-width:380px}.technical-details{margin-top:1.7rem}.technical-details summary{padding:1rem 0}}
 /* --- polish layer --- */
 html{-webkit-text-size-adjust:100%}
 .av{box-shadow:0 0 0 1px rgba(0,0,0,.1)}
@@ -284,13 +299,13 @@ body:has(dialog[open]){overflow:hidden}
 
 <main id="main">
 <section id="top">
-  <div class="av fu"><img src="assets/avatar.webp" alt="Abdelrahman Mostafa" width="128" height="128" fetchpriority="high" decoding="async" onload="this.classList.add('ok')" onerror="fb(this)"></div>
+  <div class="av fu"><img src="assets/avatar.jpg" alt="Abdelrahman Mostafa" width="128" height="128" fetchpriority="high" decoding="async" onload="this.classList.add('ok')" onerror="fb(this)"></div>
   <p class="st fu" style="--i:1">Open to full-time &amp; freelance</p>
-  <p class="kk fu" style="--i:2">Abdelrahman Mostafa</p>
-  <h1 class="fu" style="--i:3">AI that stays grounded in evidence.</h1>
-  <p class="sub fu" style="--i:4">AI Engineer focused on Generative AI, LLM applications, retrieval systems and evaluation. Project work spans evidence-grounded Q&amp;A, LangGraph workflows and end-to-end machine learning.</p>
+  <p class="kk fu" style="--i:2">AI Engineer · Giza, Egypt</p>
+  <h1 class="fu" style="--i:3">Building LLM systems grounded in evidence.</h1>
+  <p class="sub fu" style="--i:4">I build retrieval and agent applications with rigorous evaluation and clear failure handling. My work includes a LangGraph travel planner and a healthcare Q&amp;A assistant.</p>
   <div class="cta fu" style="--i:5"><a class="pl b lg" href="#projects">View my work</a><a class="ln" href="Abdelrahman_Mostafa_CV.pdf" download="Abdelrahman-Mostafa-CV.pdf" type="application/pdf">Download CV</a></div>
-  <div class="ph fu" style="--i:6"><img class="p1" src="assets/tourmate/chat.webp" alt="TourMate AI chat screen" width="600" height="1268" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI chat screen" onload="this.classList.add('ok')" onerror="fb(this)"><img class="p2" src="assets/tourmate/itinerary.webp" alt="TourMate AI itinerary screen" width="600" height="1268" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI itinerary screen" onload="this.classList.add('ok')" onerror="fb(this)"><img class="p3" src="assets/tourmate/flights.webp" alt="TourMate AI flights screen" width="600" height="1268" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI flights screen" onload="this.classList.add('ok')" onerror="fb(this)"></div>
+  <div class="ph fu" style="--i:6"><img class="p1" src="assets/tourmate/photo.png" alt="TourMate AI photo analysis screen" width="268" height="566" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI photo analysis screen" onload="this.classList.add('ok')" onerror="fb(this)"><img class="p2" src="assets/tourmate/itinerary.png" alt="TourMate AI generated itinerary screen" width="266" height="561" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI generated itinerary screen" onload="this.classList.add('ok')" onerror="fb(this)"><img class="p3" src="assets/tourmate/flights.png" alt="TourMate AI flight options screen" width="266" height="561" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge TourMate AI flight options screen" onload="this.classList.add('ok')" onerror="fb(this)"></div>
 </section>
 
 <section id="about" class="band">
@@ -304,7 +319,7 @@ body:has(dialog[open]){overflow:hidden}
         <div><strong data-n="2">2</strong><span>Teams led</span></div>
       </div>
     </div>
-    <div class="pt rv" style="--i:2"><img src="assets/profile.webp" alt="Abdelrahman Mostafa at his Cairo University graduation" width="1080" height="1427" loading="lazy" decoding="async" onload="this.classList.add('ok')" onerror="fb(this)"></div>
+    <div class="pt rv" style="--i:2"><img src="assets/profile.jpg" alt="Abdelrahman Mostafa at his Cairo University graduation" width="1080" height="1427" loading="lazy" decoding="async" onload="this.classList.add('ok')" onerror="fb(this)"></div>
   </div>
 </section>
 
@@ -318,15 +333,23 @@ body:has(dialog[open]){overflow:hidden}
 
 <section id="tourmate" class="band">
   <div class="ci">
-    <div class="pj-head rv"><span class="lt"><img src="assets/tourmate/logo-tourmate.webp" alt="" width="46" height="46" onerror="this.closest('.lt').remove()"></span><span class="pn">TourMate AI</span><span class="pm">Graduation project · Cairo University · Team of six</span></div>
+    <div class="pj-head rv"><span class="lt"><img src="assets/tourmate/logo-tourmate.png" alt="" width="46" height="46" onerror="this.closest('.lt').remove()"></span><span class="pn">TourMate AI</span><span class="pm">Graduation project · Cairo University · Team of six</span></div>
     <h2 class="rv" style="--i:1">Plan the whole trip in one conversation.</h2>
-    <p class="rv" style="--i:2">Describe a trip in chat and TourMate generates a multi-day itinerary, then supports flight and hotel selection. I led the six-person team that built it.</p>
-    <div class="cta rv" style="--i:3"><a class="pl b lg" data-demo href="https://drive.google.com/file/d/16zuxxu9YC1H8s7IxNZ5Pye_xYIf_IUpX/view?usp=sharing" target="_blank" rel="noopener">Watch the demo</a><a class="ln" href="https://github.com/AbdelrahmanMostafa33/TourMate-AI" target="_blank" rel="noopener">GitHub</a></div>
+    <p class="rv" style="--i:2">Describe a trip in chat and TourMate generates a multi-day itinerary, then supports flight and hotel selection.</p>
+    <div class="project-proof rv" style="--i:3" aria-label="TourMate AI highlights">
+      <div><b>Team leadership</b><span>Led a six-person team</span></div>
+      <div><b>6-node LangGraph</b><span>Retrieval, ranking, planning, routing and validation</span></div>
+      <div><b>6,700+ places</b><span>Candidate locations for itinerary planning</span></div>
+    </div>
+    <div class="cta rv" style="--i:4"><a class="pl b lg" data-demo href="https://drive.google.com/file/d/16zuxxu9YC1H8s7IxNZ5Pye_xYIf_IUpX/view?usp=sharing" target="_blank" rel="noopener">Watch the demo</a><a class="ln" href="https://github.com/AbdelrahmanMostafa33/TourMate-AI" target="_blank" rel="noopener">GitHub</a></div>
   </div>
 <div>
   <div class="car" id="car" role="region" aria-label="TourMate AI app screens" tabindex="0"></div>
   <div class="ctl"><button type="button" id="pv" aria-label="Previous screens"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="nx" aria-label="Next screens"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></button></div>
-  <div class="w">
+  <details class="technical-details rv">
+    <summary><span><strong>Technical architecture</strong><small>How chat becomes a trip · LangGraph planner · APIs and stack</small></span></summary>
+    <div class="technical-body">
+    <div class="w">
     <h3 class="fh rv">How a chat becomes a trip.</h3>
     <div class="dg rv" role="group" aria-label="How a chat request becomes an itinerary">
       <div class="fl">
@@ -354,15 +377,22 @@ body:has(dialog[open]){overflow:hidden}
     <div class="rv" style="--i:1"><b>LLM provider fallback</b><span>Gemini 2.5 Flash and Groq Llama 3.3 70B, with key rotation and rate-limit retries.</span></div>
     <div class="rv" style="--i:2"><b>Real APIs, full stack</b><span>Amadeus flights, OSRM routing and Stripe sandbox payments, on FastAPI, PostgreSQL, Redis and Flutter.</span></div>
   </div>
+    </div>
+  </details>
 </div>
 </section>
 
 <section id="healthcare">
   <div class="ci">
-    <div class="pj-head rv"><span class="lt"><img src="assets/healthcare/logo-healthcare.webp" alt="" width="46" height="46" onerror="this.closest('.lt').remove()"></span><span class="pn">Healthcare RAG Assistant</span><span class="pm">DEPI capstone · Team of five</span></div>
+    <div class="pj-head rv"><span class="lt"><img src="assets/healthcare/logo-healthcare.png" alt="" width="46" height="46" onerror="this.closest('.lt').remove()"></span><span class="pn">Healthcare RAG Assistant</span><span class="pm">DEPI capstone · Team of five</span></div>
     <h2 class="rv" style="--i:1">Answers only when the evidence is there.</h2>
     <p class="rv" style="--i:2">A health Q&amp;A assistant that retrieves, reranks and cites its sources, and declines to answer when the evidence is weak.</p>
-    <div class="cta rv" style="--i:3"><a class="pl b lg" data-demo="https://drive.google.com/file/d/1MQt_D8AMmUWkfIH-ICsPcfOCGjkZ4bCP/" data-title="Healthcare RAG Assistant demo" href="https://drive.google.com/file/d/1MQt_D8AMmUWkfIH-ICsPcfOCGjkZ4bCP/view?usp=sharing" target="_blank" rel="noopener">Watch the demo</a><a class="ln" href="https://github.com/AbdelrahmanMostafa33/Healthcare-RAG-Assistant" target="_blank" rel="noopener">View on GitHub</a></div>
+    <div class="project-proof rv" style="--i:3" aria-label="Healthcare RAG Assistant evaluation highlights">
+      <div><b>79 / 87</b><span>Test cases matched the expected answer or abstention behavior</span></div>
+      <div><b>100% citation IDs</b><span>All 48 answers cited supplied passages</span></div>
+      <div><b>11 / 12</b><span>Abstentions judged appropriate in the test subset</span></div>
+    </div>
+    <div class="cta rv" style="--i:4"><a class="pl b lg" data-demo="https://drive.google.com/file/d/1MQt_D8AMmUWkfIH-ICsPcfOCGjkZ4bCP/" data-title="Healthcare RAG Assistant demo" href="https://drive.google.com/file/d/1MQt_D8AMmUWkfIH-ICsPcfOCGjkZ4bCP/view?usp=sharing" target="_blank" rel="noopener">Watch the demo</a><a class="ln" href="https://github.com/AbdelrahmanMostafa33/Healthcare-RAG-Assistant" target="_blank" rel="noopener">View on GitHub</a></div>
   </div>
   <div class="w">
     <div class="vw rv">
@@ -375,14 +405,17 @@ body:has(dialog[open]){overflow:hidden}
       <p class="vc" aria-live="polite"></p>
       <div class="vp"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
         <div class="vs">
-          <img src="assets/healthcare/symptoms.webp" data-i="0" alt="Healthcare RAG Assistant: answer on type 2 diabetes symptoms with numbered citations and five sources" width="1159" height="1858">
-          <img src="assets/healthcare/metformin.webp" data-i="1" alt="Healthcare RAG Assistant: a short cited answer about metformin and prediabetes" width="1159" height="1019" loading="lazy">
-          <img src="assets/healthcare/safety.webp" data-i="2" alt="Healthcare RAG Assistant: emergency safety response to chest pain" width="1159" height="1142" loading="lazy">
-          <img src="assets/healthcare/abstain.webp" data-i="3" alt="Healthcare RAG Assistant: declining an out-of-scope question" width="1159" height="928" loading="lazy">
+          <img src="assets/healthcare/symptoms.png" data-i="0" alt="Healthcare RAG Assistant: answer on type 2 diabetes symptoms with numbered citations and five sources" width="1159" height="1858">
+          <img src="assets/healthcare/metformin.png" data-i="1" alt="Healthcare RAG Assistant: a short cited answer about metformin and prediabetes" width="1159" height="1019" loading="lazy">
+          <img src="assets/healthcare/safety.png" data-i="2" alt="Healthcare RAG Assistant: emergency safety response to chest pain" width="1159" height="1142" loading="lazy">
+          <img src="assets/healthcare/abstain.png" data-i="3" alt="Healthcare RAG Assistant: declining an out-of-scope question" width="1159" height="928" loading="lazy">
         </div>
       </div>
       <div class="zm"><button class="pl o" id="zm" type="button">View full size</button></div>
     </div>
+    <details class="technical-details rv">
+    <summary><span><strong>Architecture and evaluation</strong><small>Retrieval and abstention flow · detailed test results · limitations</small></span></summary>
+    <div class="technical-body">
     <h3 class="fh rv">How a question becomes an answer.</h3>
     <div class="dg rv" role="group" aria-label="How a question flows through the assistant">
       <div class="fl">
@@ -403,6 +436,8 @@ body:has(dialog[open]){overflow:hidden}
       <div class="rv" style="--i:3"><b class="n">5 of 8</b><span>Policy-scope abstention. The weakest spot, and the one I’d fix first.</span></div>
     </div>
     <p class="fine">Evaluated on a 255-question labeled dataset, with an 87-question test subset. The assistant matched expected answer/abstention behavior on 79 of 87 test questions (90.8%). Breakdown metrics above use an LLM judge (gpt-oss-120b, rubric outcomes-v4), so treat them as exploratory estimates, not verified accuracy. Labels were not clinician-reviewed. Educational project; not a medical device and not clinically validated.</p>
+    </div>
+    </details>
   </div>
 </section>
 
@@ -484,8 +519,8 @@ body:has(dialog[open]){overflow:hidden}
       <article class="credential-card rv" style="--i:1">
         <p class="skill-kicker">ICPC / ECPC</p>
         <h3>Competitive programming</h3>
-        <div class="award-line"><strong>84th</strong><span>ECPC 2023 Regionals</span></div>
-        <div class="award-line"><strong>Honorable Mention</strong><span>ECPC 2025 Regionals</span></div>
+        <div class="award-line"><strong>Honorable Mention</strong><span>2024 ICPC ECPC Qualifications</span></div>
+        <div class="award-line"><strong>84th place</strong><span>2023 ICPC ECPC Qualifications</span></div>
         <div class="profile-links">
           <a href="https://codeforces.com/profile/AbdoMatrix" target="_blank" rel="noopener">Codeforces</a>
           <a href="https://leetcode.com/u/AbdoMatrix/" target="_blank" rel="noopener">LeetCode</a>
@@ -521,7 +556,7 @@ body:has(dialog[open]){overflow:hidden}
 <footer><span>© 2026 Abdelrahman Mostafa</span><span>AI Engineer · Giza, Egypt</span></footer>
 
 <dialog id="dlg" aria-label="Project demo video"><button type="button" class="x" id="dx" aria-label="Close video">✕</button><a class="dv" id="dv" href="#" target="_blank" rel="noopener">Not playing? Open in Drive ↗</a><iframe id="fr" title="TourMate AI demo" allow="autoplay;fullscreen"></iframe></dialog>
-<dialog id="lb" class="lb" aria-label="Screenshot, full size"><button type="button" class="x" id="lx" aria-label="Close screenshot">✕</button><div class="lbs"><img id="li" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="></div></dialog>
+<dialog id="lb" class="lb" aria-label="Screenshot, full size"><button type="button" class="x" id="lx" aria-label="Close screenshot">✕</button><div class="lbs"><img id="li" alt="" src="assets/apple-touch-icon.png"></div></dialog>
 
 <script>
 const $=s=>[...document.querySelectorAll(s)];
@@ -547,8 +582,8 @@ const fonts=document.fonts?Promise.all(['400','600'].map(w=>document.fonts.load(
 const pic=new Promise(r=>{if(!av||(av.complete&&av.naturalWidth))return r();av.addEventListener('load',r);av.addEventListener('error',()=>{if(!av.isConnected)r()})});
 Promise.race([Promise.all([fonts,pic]),new Promise(r=>setTimeout(r,1200))]).then(()=>{document.documentElement.classList.add('ready');setTimeout(()=>$('.rv').forEach(el=>io.observe(el)),1100)});
 const D='https://drive.google.com/file/d/16zuxxu9YC1H8s7IxNZ5Pye_xYIf_IUpX/';
-const S=[['Just say where.','Describe a trip in plain language.','chat'],['Watch it plan.','Live progress as it loads your profile, finds places and builds the itinerary.','progress'],['A day-by-day plan.','Itineraries shaped by your travel style.','itinerary'],['See it on the map.','Every stop, routed.','map'],['Real flights.','Search flights without leaving the chat.','flights'],['Pick a hotel.','Compare stays for your trip.','hotels'],['Review the total.','Flight and hotel in one price breakdown, with Pay now or Book later.','summary'],['Pay in the chat.','Stripe sandbox checkout, right in the conversation.','payment'],['Every trip, tracked.','Planning, draft and confirmed trips in one list.','trips'],['Search naturally.','Describe what you want, or filter by city and type.','search'],['Your travel persona.','A profile built from your preferences.','persona']];
-car.innerHTML=S.map(([t,d,n])=>`<article class="sl rv"><div class="tx"><h3>${t}</h3><p>${d}</p></div><div class="im"><img src="assets/tourmate/${n}.webp" alt="TourMate AI: ${t}" width="600" height="1268" loading="lazy" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge screen: ${t}" onload="this.classList.add('ok')" onerror="fb(this)"></div></article>`).join('');
+const S=[['Welcome to TourMate.','Start a conversation or choose a suggested trip idea.','welcome'],['Photo-led planning.','Turn a travel photo into preferences for the next trip.','photo'],['Start with a chat.','Describe where you want to go in plain language.','chat'],['Shape the plan.','Review detected interests before itinerary generation.','progress'],['A day-by-day itinerary.','A generated three-day plan with place details.','itinerary'],['Approve before booking.','Confirm the itinerary, then continue to flights.','approval'],['Compare flights.','Review round-trip options and choose a flight.','flights'],['Choose a hotel.','Compare stays, prices and amenities.','hotels'],['Review the trip total.','See flight and hotel costs before paying or booking later.','summary'],['Open your trip.','Review preferences and the generated itinerary.','trip-detail'],['See every stop on a map.','Browse planned places and routes visually.','map'],['Booking details.','Review flight and hotel confirmation information.','booking'],['Every trip, tracked.','Planning, draft and confirmed trips in one list.','trips'],['Explore places.','Browse attractions, hotels and restaurants.','explore'],['Search naturally.','Find places by city or a plain-language request.','search'],['Save places for later.','Keep places you want to revisit together.','saved'],['A traveler persona.','See travel preferences summarized in one profile.','persona']];
+car.innerHTML=S.map(([t,d,n])=>`<article class="sl rv"><div class="tx"><h3>${t}</h3><p>${d}</p></div><div class="im"><img src="assets/tourmate/${n}.png" alt="TourMate AI: ${t}" width="266" height="561" loading="lazy" decoding="async" data-z tabindex="0" role="button" aria-label="Enlarge screen: ${t}" onload="this.classList.add('ok')" onerror="fb(this)"></div></article>`).join('');
 (()=>{const vw=document.querySelector('.vw');if(!vw)return;
 const bar=vw.querySelector('.tabs'),cap=vw.querySelector('.vc'),vs=vw.querySelector('.vs');
 let cur='0';
